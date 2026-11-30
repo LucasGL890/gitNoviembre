@@ -44,8 +44,8 @@ gh repo create gitNoviembre --private --source=. --remote=origin --push
 > Nos permite crear repositorios en github desde comandos
 
 ## Mi repositorio
-![Descripción de la imagen](<img width="1912" height="965" alt="Captura desde 2026-11-30 20-14-29" src="https://github.com/user-attachments/assets/9740eaa2-2e3d-4289-9be4-013ef9977cac" />
-)
+![Descripción de la imagen]
+(<img width="1912" height="965" alt="Captura desde 2026-11-30 20-14-29" src="https://github.com/user-attachments/assets/9740eaa2-2e3d-4289-9be4-013ef9977cac" />)
 
 ![Descripción de la imagen](https://imgs.search.brave.com/ybPjw_ucDYk2ANIQz7cqTqfkg71S4aDWCjRL_Lteu4k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZWxuYWNpb25hbC5j/YXQvdXBsb2Fkcy9z/MS82MC82My81MS8z/Mi9mZWlqb28tYS1s/ZXMteGFyeGVzLXNv/Y2lhbHMuanBlZw)
 
